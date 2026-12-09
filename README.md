@@ -5,6 +5,20 @@ Hand rehabilitation plays a critical role in recovery from neurological and musc
 
 This project presents a **real-time, gesture-based hand rehabilitation system** that leverages computer vision techniques to track hand movements and convert rehabilitation exercises into interactive, gamified tasks.
 
+## Live Interactive Demo
+
+[![Launch Application](https://img.shields.io/badge/Live_Demo-Launch_Kinetic_Command-00897B?style=for-the-badge&logo=github)](https://caroline-18.github.io/Gesture-Based-Hand-Rehabilitation/)
+
+Experience real-time hand gesture recognition, interactive rehabilitation exercises, automatic repetition counting, and session progress tracking directly in your browser.
+
+- No installation required.
+- Supports six interactive hand movements.
+- Real-time MediaPipe hand landmark detection.
+- Webcam processing directly on your device.
+- Downloadable session statistics.
+
+**Note:** This application is a research and educational demonstration, not a clinically validated rehabilitation tool.
+
 ---
 
 ## Problem Statement
